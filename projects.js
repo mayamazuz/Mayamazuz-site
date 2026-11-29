@@ -109,7 +109,7 @@
     return '<div style="position: sticky; top: 0; z-index: 2; background: #1C1A17; border-bottom: 1px solid #3A352E">' +
       '<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">' +
       '<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.1em; color: #D9D1C2">מהסטודיו</span>' +
-      '<button type="button" data-close style="background: none; border: 1px solid #FBF9F5; color: #FBF9F5; padding: 8px 16px; border-radius: 2px; font: inherit; font-size: 15px; cursor: pointer">חזרה לפרויקטים ×</button>' +
+      '<button type="button" data-close style="background: none; border: 1px solid #FBF9F5; color: #FBF9F5; padding: 8px 16px; border-radius: 10px; font: inherit; font-size: 15px; cursor: pointer">חזרה לפרויקטים ×</button>' +
       '</div></div>' +
       '<div style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 96px">' +
       '<div style="display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: flex-end; margin-bottom: 32px">' +
