@@ -25,22 +25,6 @@ img{background:#EDE5D6}.logo-white{filter:brightness(0) invert(1);background:non
 <script>
 document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});
 </script>
-<style>
-.hero{position:relative;overflow:hidden;min-height:calc(100vh - 89px);min-height:calc(100svh - 89px);display:flex;align-items:center;justify-content:center;text-align:center;color:#FBF9F5;background:#3A352E}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%;background:#3A352E}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,26,23,.30) 0%,rgba(28,26,23,.50) 55%,rgba(28,26,23,.68) 100%)}
-.hero-in{position:relative;max-width:900px;padding:96px 24px 110px}
-.hero-kick{margin:0 0 24px;font-size:15px;font-weight:700;letter-spacing:.22em;color:#EBD9C8}
-.hero-h1{margin:0;font-family:'CoFo Peshka','CoFo Peshka Variable','Heebo',sans-serif;font-size:48px;line-height:1.22;font-weight:700;text-shadow:0 2px 24px rgba(0,0,0,.25)}
-.hero-h1 span{color:#F3D3C4}
-.hero-p{margin:28px auto 0;max-width:580px;font-size:19px;line-height:1.7;color:rgba(251,249,245,.9)}
-.hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:40px}
-.hero-btns a{text-decoration:none;padding:16px 30px;font-weight:700;border-radius:14px}
-.hero-b1{background:#9E2337;color:#FFFFFF}.hero-b1:hover{background:#7F1B2C;color:#FFFFFF}
-.hero-b2{border:1.5px solid rgba(251,249,245,.85);color:#FBF9F5;padding:15px 30px!important}.hero-b2:hover{background:rgba(251,249,245,.14);color:#FBF9F5}
-.hero-cap{position:absolute;bottom:18px;right:24px;left:24px;margin:0;font-size:13px;color:rgba(251,249,245,.72);text-align:right}
-@media (max-width:640px){.hero{min-height:calc(92svh - 120px)}.hero-in{padding:72px 20px 96px}.hero-kick{letter-spacing:.14em;margin-bottom:18px}.hero-h1{font-size:34px!important}.hero-p{font-size:17px}}
-</style>
 </head>
 <body>
 <div dir="rtl" style="font-family: 'CoFo Peshka', 'Assistant', sans-serif; color: #1C1A17; background: #FBF9F5; font-size: 18px; line-height: 1.6">
@@ -59,24 +43,25 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 <a href="consult.html" style="text-decoration: none; padding: 10px 16px">ייעוץ לבונים פרטיים</a>
 </div></details>
 <a href="projects.html" style="text-decoration: none">פרויקטים</a>
-<a href="#contact" style="text-decoration: none; background: #1C1A17; color: #FBF9F5; padding: 10px 20px; border-radius: 14px; font-weight: 600">לדבר איתי</a>
+<a href="#contact" style="text-decoration: none; background: #1C1A17; color: #FBF9F5; padding: 10px 20px; border-radius: 10px; font-weight: 600">לדבר איתי</a>
 </nav>
 </div>
 </header>
 
-<section id="top" class="hero" aria-label="פתיחה">
-<img class="hero-img" src="https://static.wixstatic.com/media/694e92_774099b3412841d08b0cf5a9f78fa0ae~mv2.jpg/v1/fill/w_2400,h_1500,al_c,q_85,enc_avif,quality_auto/carmit-living.jpg" alt="סלון עם קשתות, קורות עץ ואור אחר צהריים שנכנס לעומק החלל" fetchpriority="high">
-<div class="hero-shade" aria-hidden="true"></div>
-<div class="hero-in">
-<p class="hero-kick">אדריכלות מקומית · נגב וערבה</p>
-<h1 class="hero-h1">לתכנן לאנשים,<br>לעבוד עם האקלים,<br><span>להשאיר מרחב לכל השאר לקרות.</span></h1>
-<p class="hero-p">מבני ציבור ובתים בנגב ובערבה, שמתוכננים מתוך מחשבה על המקום ועל האדם: השמש והחומר, הקהילה ודרך החיים. מבנים שנעים להיות בהם באוגוסט, ושנבנו בשביל מי שחי בתוכם.</p>
-<div class="hero-btns">
-<a href="#contact" class="hero-b1">לתיאום שיחת היכרות</a>
-<a href="projects.html" class="hero-b2">לפרויקטים</a>
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 15px; font-weight: 700; letter-spacing: 0.12em; color: #9E2337">אדריכלות מקומית · נגב וערבה</p>
+<h1 style="margin: 0; font-family: 'CoFo Peshka', 'CoFo Peshka Variable', 'Heebo', sans-serif; font-size: 54px; line-height: 1.12; font-weight: 900">לתכנן לאנשים,<br>לעבוד עם האקלים,<br><span style="color: #9E2337">להשאיר מרחב לכל השאר לקרות.</span></h1>
+<p style="margin: 28px 0 0; font-size: 21px; color: #5A534A; max-width: 520px">מבני ציבור ובתים בנגב ובערבה, שמתוכננים מתוך מחשבה על המקום ועל האדם: השמש והחומר, הקהילה ודרך החיים. מבנים שנעים להיות בהם באוגוסט, ושנבנו בשביל מי שחי בתוכם.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px">
+<a href="#contact" style="text-decoration: none; background: #9E2337; color: #FFFFFF; padding: 16px 28px; font-weight: 700; border-radius: 10px">לתיאום שיחת היכרות</a>
+<a href="projects.html" style="text-decoration: none; border: 1.5px solid #1C1A17; padding: 15px 28px; font-weight: 600; border-radius: 10px">לפרויקטים</a>
 </div>
 </div>
-<p class="hero-cap">כרמית. אור נמוך שנכנס עמוק בחורף, קורות ומעטפת שמחזיקות קריר בקיץ.</p>
+<div style="flex: 1 1 420px; min-width: 0; position: relative">
+<img src="https://static.wixstatic.com/media/694e92_774099b3412841d08b0cf5a9f78fa0ae~mv2.jpg/v1/fill/w_1400,h_1400,al_c,q_85,enc_avif,quality_auto/carmit-living.jpg" alt="סלון עם קשתות, קורות עץ ואור אחר צהריים שנכנס לעומק החלל" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 50%">
+<p style="margin: 14px 0 0; font-size: 14px; color: #5A534A">כרמית. אור נמוך שנכנס עמוק בחורף, קורות ומעטפת שמחזיקות קריר בקיץ.</p>
+</div>
 </section>
 
 <section aria-label="למי אני מתכננת" style="background: #F2ECE1; border-top: 1px solid #E4DCCD; border-bottom: 1px solid #E4DCCD">
@@ -167,7 +152,7 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 <div style="margin-top: 36px; background: #F2ECE1; padding: 28px; border-right: 4px solid #9E2337">
 <p style="margin: 0; font-weight: 700; font-size: 19px">מתנה לפני שקונים מגרש</p>
 <p style="margin: 8px 0 16px; color: #3D3830; font-size: 17px">המדריך "7 שאלות לפני שקונים מגרש בנגב ובערבה": מה מותר לבנות, מה יש מתחת לאדמה, מאיפה השמש, וכמה זה באמת עולה.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px"><a href="https://wa.me/972524465443?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%90%D7%99%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%227%20%D7%A9%D7%90%D7%9C%D7%95%D7%AA%20%D7%9C%D7%A4%D7%A0%D7%99%20%D7%A9%D7%A7%D7%95%D7%A0%D7%99%D7%9D%20%D7%9E%D7%92%D7%A8%D7%A9%22" target="_blank" rel="noopener" style="text-decoration: none; background: #9E2337; color: #FBF9F5; padding: 12px 20px; border-radius: 14px; font-weight: 700">לקבלת המדריך בוואטסאפ</a><a href="guide.html" style="font-weight: 700; color: #9E2337">או לקריאה כאן ←</a></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px"><a href="https://wa.me/972524465443?text=%D7%94%D7%99%D7%99%20%D7%9E%D7%90%D7%99%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%90%D7%AA%20%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A%20%227%20%D7%A9%D7%90%D7%9C%D7%95%D7%AA%20%D7%9C%D7%A4%D7%A0%D7%99%20%D7%A9%D7%A7%D7%95%D7%A0%D7%99%D7%9D%20%D7%9E%D7%92%D7%A8%D7%A9%22" target="_blank" rel="noopener" style="text-decoration: none; background: #9E2337; color: #FBF9F5; padding: 12px 20px; border-radius: 10px; font-weight: 700">לקבלת המדריך בוואטסאפ</a><a href="guide.html" style="font-weight: 700; color: #9E2337">או לקריאה כאן ←</a></div>
 </div>
 <div style="margin-top: 32px; display: flex; flex-direction: column; gap: 8px; font-size: 18px">
 <a href="https://wa.me/972524465443" data-wa="היי מאיה, הגעתי מהאתר." data-wa-place="home_contact" style="font-weight: 700">וואטסאפ: 052-4465443</a>
@@ -197,7 +182,7 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 <label for="f-msg" style="font-weight: 600; font-size: 16px">כמה מילים על הפרויקט (לא חובה)</label>
 <textarea id="f-msg" rows="3" style="font: inherit; padding: 14px; border: 1px solid #BDB3A2; background: #FBF9F5; border-radius: 2px"></textarea>
 </div>
-<button type="submit" style="font: inherit; font-weight: 700; background: #9E2337; color: #FFFFFF; border: none; padding: 16px; border-radius: 14px; cursor: pointer; min-height: 52px">שלחו, אחזור אליכם</button>
+<button type="submit" style="font: inherit; font-weight: 700; background: #9E2337; color: #FFFFFF; border: none; padding: 16px; border-radius: 10px; cursor: pointer; min-height: 52px">שלחו, אחזור אליכם</button>
 </form>
 </section>
 
