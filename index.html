@@ -25,6 +25,12 @@ img{background:#EDE5D6}.logo-white{filter:brightness(0) invert(1);background:non
 <script>
 document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});
 </script>
+<style>
+.top-bg{position:absolute;inset:0;background:url(https://static.wixstatic.com/media/694e92_774099b3412841d08b0cf5a9f78fa0ae~mv2.jpg/v1/fill/w_1400,h_1400,al_c,q_85,enc_avif,quality_auto/carmit-living.jpg) 30% 50%/cover no-repeat}
+.top-shade{position:absolute;inset:0;background:linear-gradient(to left,rgba(251,249,245,.94) 0%,rgba(251,249,245,.86) 45%,rgba(251,249,245,.45) 100%)}
+.top-cap{position:absolute;left:24px;bottom:16px;margin:0;font-size:13px;color:#5A534A}
+@media (max-width:640px){.top-shade{background:rgba(251,249,245,.84)}.top-cap{right:24px}}
+</style>
 </head>
 <body>
 <div dir="rtl" style="font-family: 'CoFo Peshka', 'Assistant', sans-serif; color: #1C1A17; background: #FBF9F5; font-size: 18px; line-height: 1.6">
@@ -48,8 +54,11 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 </div>
 </header>
 
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
-<div style="flex: 1 1 460px; min-width: 0">
+<section id="top" style="position: relative; overflow: hidden">
+<div class="top-bg" aria-hidden="true"></div>
+<div class="top-shade" aria-hidden="true"></div>
+<div style="position: relative; max-width: 1200px; margin: 0 auto; padding: 120px 24px 130px; display: flex">
+<div style="flex: 0 1 640px; min-width: 0">
 <p style="margin: 0 0 20px; font-size: 15px; font-weight: 700; letter-spacing: 0.12em; color: #9E2337">אדריכלות מקומית · נגב וערבה</p>
 <h1 style="margin: 0; font-family: 'CoFo Peshka', 'CoFo Peshka Variable', 'Heebo', sans-serif; font-size: 54px; line-height: 1.12; font-weight: 900">לתכנן לאנשים,<br>לעבוד עם האקלים,<br><span style="color: #9E2337">להשאיר מרחב לכל השאר לקרות.</span></h1>
 <p style="margin: 28px 0 0; font-size: 21px; color: #5A534A; max-width: 520px">מבני ציבור ובתים בנגב ובערבה, שמתוכננים מתוך מחשבה על המקום ועל האדם: השמש והחומר, הקהילה ודרך החיים. מבנים שנעים להיות בהם באוגוסט, ושנבנו בשביל מי שחי בתוכם.</p>
@@ -58,10 +67,8 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 <a href="projects.html" style="text-decoration: none; border: 1.5px solid #1C1A17; padding: 15px 28px; font-weight: 600; border-radius: 10px">לפרויקטים</a>
 </div>
 </div>
-<div style="flex: 1 1 420px; min-width: 0; position: relative">
-<img src="https://static.wixstatic.com/media/694e92_774099b3412841d08b0cf5a9f78fa0ae~mv2.jpg/v1/fill/w_1400,h_1400,al_c,q_85,enc_avif,quality_auto/carmit-living.jpg" alt="סלון עם קשתות, קורות עץ ואור אחר צהריים שנכנס לעומק החלל" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 62% 50%">
-<p style="margin: 14px 0 0; font-size: 14px; color: #5A534A">כרמית. אור נמוך שנכנס עמוק בחורף, קורות ומעטפת שמחזיקות קריר בקיץ.</p>
 </div>
+<p class="top-cap">כרמית. אור נמוך שנכנס עמוק בחורף, קורות ומעטפת שמחזיקות קריר בקיץ.</p>
 </section>
 
 <section aria-label="למי אני מתכננת" style="background: #F2ECE1; border-top: 1px solid #E4DCCD; border-bottom: 1px solid #E4DCCD">
