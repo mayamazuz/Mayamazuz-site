@@ -24,6 +24,21 @@ img{background:#EDE5D6}.logo-white{filter:brightness(0) invert(1);background:non
 <script>
 document.addEventListener('click',function(e){document.querySelectorAll('details.dd[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open');});});
 </script>
+<style>
+.tool{flex:1 1 380px;min-width:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px}
+.tool h2{margin:0;font-family:'CoFo Peshka','CoFo Peshka Variable','Heebo',sans-serif;font-size:26px;font-weight:700;line-height:1.2}
+.tool-btn{text-decoration:none;background:#9E2337;color:#FBF9F5;padding:12px 24px;border-radius:10px;font-weight:700;border:0;font-size:16px;cursor:pointer;white-space:nowrap}
+.tool-btn:hover{background:#7F1B2C;color:#FBF9F5}
+#table-dialog{border:0;border-top:4px solid #9E2337;padding:0;max-width:440px;width:calc(100% - 32px);background:#FBF9F5;color:#1C1A17}
+#table-dialog::backdrop{background:rgba(28,26,23,.45)}
+#table-form{position:relative;padding:32px 28px;display:flex;flex-direction:column;gap:16px}
+#table-form h2{margin:0;font-family:'CoFo Peshka','Heebo',sans-serif;font-size:26px;font-weight:900;padding-left:28px}
+#table-form p{margin:0;color:#3D3830;font-size:16px}
+#table-form label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+#table-form input{font-size:17px;padding:11px 12px;border:1px solid #D9D1C2;border-radius:2px;background:#fff}
+#table-form .tool-btn{align-self:flex-start;margin-top:6px}
+.td-close{position:absolute;top:10px;left:12px;background:none;border:0;font-size:28px;line-height:1;cursor:pointer;color:#5A534A}
+</style>
 </head>
 <body>
 <div dir="rtl" style="font-family: 'CoFo Peshka', 'Assistant', sans-serif; color: #1C1A17; background: #FBF9F5; font-size: 18px; line-height: 1.6">
@@ -84,11 +99,28 @@ document.addEventListener('click',function(e){document.querySelectorAll('details
 <figure style="margin: 64px 0 0"><img src="img/living-dining-render.jpg" alt="הדמיה של מרחב משפחתי: סלון מונמך, פינת אוכל ומטבח במפלסים שונים, עם חלונות גדולים לנוף" width="2000" height="1125" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 10px"><figcaption style="margin: 10px 0 0; font-size: 14px; color: #5A534A">סלון מונמך, פינת אוכל ומטבח: מקומות שונים למפגש בתוך מרחב אחד. הדמיה.</figcaption></figure>
 </section>
 
-<section style="background: #F2ECE1; border-top: 1px solid #E4DCCD; border-bottom: 1px solid #E4DCCD">
-<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
-<h2 style="margin: 0; font-family: 'CoFo Peshka', 'CoFo Peshka Variable', 'Heebo', sans-serif; font-size: 34px; font-weight: 700">7 שאלות לפני שקונים מגרש</h2>
-<a href="guide.html" style="text-decoration: none; background: #9E2337; color: #FBF9F5; padding: 12px 24px; border-radius: 10px; font-weight: 700">למדריך ←</a>
+<section aria-label="כלים לפני שבונים" style="background: #F2ECE1; border-top: 1px solid #E4DCCD; border-bottom: 1px solid #E4DCCD">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px; display: flex; flex-wrap: wrap; gap: 24px 48px">
+<div class="tool">
+<h2>7 שאלות לפני שקונים מגרש</h2>
+<a href="guide.html" class="tool-btn">למדריך ←</a>
+</div>
+<div class="tool">
+<h2>טבלה למעקב אחר עלויות הבנייה</h2>
+<a href="tavla-bniya-7k3m/" class="tool-btn" data-open-table>לטבלה ←</a>
+</div>
 </div></section>
+<dialog id="table-dialog" aria-labelledby="table-dialog-title">
+<form id="table-form" method="dialog">
+<button type="button" class="td-close" aria-label="סגירה" data-close-table>×</button>
+<h2 id="table-dialog-title">טבלה למעקב אחר עלויות הבנייה</h2>
+<p>קובץ אקסל עם כל סעיפי הבנייה של בית פרטי, מהמגרש ועד הגמר. השאירו שם וטלפון, והטבלה תיפתח מיד.</p>
+<label>שם<input name="name" required autocomplete="name"></label>
+<label>טלפון<input name="phone" type="tel" required autocomplete="tel" inputmode="tel"></label>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button type="submit" class="tool-btn">לפתיחת הטבלה</button>
+</form>
+</dialog>
 
 <section aria-label="הסדרה באינסטגרם" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
 <div style="border: 1.5px solid #1C1A17; padding: 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px">
@@ -167,5 +199,23 @@ var c=sec.querySelector('[data-close-public]');if(c)c.addEventListener('click',f
 if(location.hash==='#public-experience')set(true,true);})();
 </script>
 <script src="projects.js?v=20261122" defer></script>
+<script>
+(function(){
+var dlg=document.getElementById('table-dialog'),form=document.getElementById('table-form'),open=document.querySelector('[data-open-table]');
+if(!dlg||!form||!open||typeof dlg.showModal!=='function')return;
+var url=open.getAttribute('href');
+open.addEventListener('click',function(e){e.preventDefault();dlg.showModal();if(window.mmTrack)window.mmTrack('table_click',{place:'homes'});});
+dlg.querySelector('[data-close-table]').addEventListener('click',function(){dlg.close();});
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(form._honey.value){return;}
+  var data={name:form.name.value,phone:form.phone.value,_subject:'בקשה לטבלת עלויות הבנייה מהאתר',_template:'table',page:location.href};
+  if(window.mmTrack)window.mmTrack('table_lead',{place:'homes'});
+  var go=function(){location.href=url;};
+  var t=setTimeout(go,2500);
+  try{fetch('https://formsubmit.co/ajax/mayamazuz@gmail.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}).then(function(){clearTimeout(t);go();},function(){clearTimeout(t);go();});}catch(x){clearTimeout(t);go();}
+});
+})();
+</script>
 </body>
 </html>
